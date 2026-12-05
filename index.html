@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KDP PrintReady Inspector Pro — Check Your Book Before KDP Rejects It</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Verdana,Geneva,sans-serif;background:#f4f6f8;color:#1c2430;line-height:1.6}
+  header{background:linear-gradient(135deg,#0b6e4f,#12805c);color:#fff;text-align:center;padding:52px 18px 44px}
+  header .brand{color:#7be3b8;font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px}
+  header h1{font-size:34px;line-height:1.25;max-width:820px;margin:0 auto 14px}
+  header p{font-size:17px;color:#d8f5e7;max-width:680px;margin:0 auto}
+  .wrap{max-width:860px;margin:0 auto;padding:26px 16px 70px}
+  .card{background:#fff;border:1px solid #d9e0e6;border-radius:14px;padding:24px;margin:16px 0;box-shadow:0 1px 3px rgba(20,30,40,.06)}
+  h2{font-size:23px;margin-bottom:12px;color:#083b2a}
+  p{font-size:16px;margin-bottom:12px}
+  ul.checks{list-style:none;margin:8px 0}
+  ul.checks li{font-size:16px;padding:9px 0 9px 34px;position:relative;border-bottom:1px solid #eef2f4}
+  ul.checks li:before{content:"🔍";position:absolute;left:2px}
+  .steps{display:flex;gap:12px;flex-wrap:wrap}
+  .step{flex:1;min-width:200px;background:#eef7f2;border-radius:12px;padding:16px;text-align:center}
+  .step b{display:block;font-size:17px;margin-bottom:6px;color:#0b6e4f}
+  .price{text-align:center}
+  .price .was{color:#8a97a3;text-decoration:line-through;font-size:19px}
+  .price .now{font-size:44px;font-weight:800;color:#0b6e4f}
+  .buy{display:block;background:#e8590c;color:#fff;text-align:center;font-size:20px;font-weight:800;padding:18px;border-radius:12px;text-decoration:none;margin:16px auto;max-width:520px}
+  .buy:hover{background:#d9480f}
+  .guarantee{text-align:center;font-size:14.5px;color:#556}
+  details{border-bottom:1px solid #e3e9ee;padding:12px 0}
+  summary{font-weight:700;font-size:16px;cursor:pointer}
+  details p{margin-top:8px;color:#445}
+  .embed{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000}
+  .embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .report-mock{background:#0f2536;color:#d7ecff;border-radius:12px;padding:18px;font-size:14.5px;line-height:1.9}
+  .report-mock b{color:#fff}
+  footer{text-align:center;color:#93a5ab;font-size:13px;padding:0 14px 34px}
+  .sticky{display:none}
+  @media(max-width:640px){ .sticky{display:block;position:fixed;left:0;right:0;bottom:0;background:#e8590c;color:#fff;text-align:center;font-weight:800;font-size:17px;padding:15px;text-decoration:none;z-index:9} header h1{font-size:27px} }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Songlap Deals</div>
+  <h1>Upload to KDP with confidence — catch the mistakes that get books rejected, <u>before</u> you upload</h1>
+  <p>KDP PrintReady Inspector Pro checks your interior PDF and cover against Amazon KDP's print rules and tells you, in plain words, exactly what to fix.</p>
+</header>
+
+<div class="wrap">
+
+  <div class="card" id="videoCard" style="display:none">
+    <h2 style="text-align:center">▶ Watch it check a real book — 2 minutes</h2>
+    <div class="embed"><iframe id="videoFrame" src="" title="KDP PrintReady Inspector Pro demo" allowfullscreen></iframe></div>
+  </div>
+
+  <div class="card">
+    <h2>The rejection email nobody wants</h2>
+    <p>You spend days making a book. You upload it to KDP… and back comes a rejection — wrong page size, margins too close to the edge, a font that was never embedded, a picture too blurry to print. KDP's messages are short and confusing, so you guess, re-export, and upload again. And again.</p>
+    <p><b>PrintReady Inspector Pro ends the guessing.</b> Drop in the exact PDF you plan to upload. In about a minute it checks the things KDP checks — and shows you a clear ✅ / ❌ report with the exact pages that have problems.</p>
+  </div>
+
+  <div class="card">
+    <h2>What it checks for you</h2>
+    <ul class="checks">
+      <li><b>Page size</b> — every page measured against your trim size and bleed choice, to the hundredth of an inch</li>
+      <li><b>Margins &amp; gutter</b> — words or pictures too close to any edge, listed page by page (gutter size adjusts to your page count, like KDP)</li>
+      <li><b>Fonts embedded</b> — every font that prints text is checked; un-embedded fonts are named</li>
+      <li><b>Picture quality</b> — the real DPI of every image at its printed size; blurry ones flagged with their page numbers</li>
+      <li><b>Blank pages</b> — found and listed, including risky ones in the middle of the book</li>
+      <li><b>Page count</b> — checked against KDP's allowed range for your paper</li>
+      <li><b>Cover wrap (bonus)</b> — your full cover measured against the exact wrap KDP needs for your trim, pages and paper — plus the barcode area and spine rules</li>
+    </ul>
+    <div class="report-mock">
+      <b>Sample report:</b><br>
+      ✅ Page size — exactly right<br>
+      ❌ Margins — pages 14, 15 have text too close to the inside edge<br>
+      ❌ Fonts — "Helvetica" is NOT embedded<br>
+      ⚠️ Picture quality — one picture at 120 DPI on page 32
+    </div>
+    <p style="margin-top:12px">Your files are checked <b>inside your own browser</b> — your book is never uploaded to any server. Print or save the report and fix everything in one pass.</p>
+  </div>
+
+  <div class="card">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step"><b>1. Pick your book</b>Choose your trim size, paper and bleed — the same choices you make in KDP.</div>
+      <div class="step"><b>2. Drop in your PDF</b>Add your interior PDF (and your cover, if you want it checked too).</div>
+      <div class="step"><b>3. Read your report</b>One big button. A clear verdict: ready to upload, or the exact fixes to make first.</div>
+    </div>
+  </div>
+
+  <div class="card price">
+    <h2>Get KDP PrintReady Inspector Pro</h2>
+    <p class="was">Regular price $47</p>
+    <p class="now">$27</p>
+    <p>One-time payment. Yours forever — check every book you ever publish.<br>Personal Use license · Works in any modern browser · Nothing to install</p>
+    <a class="buy" href="__BUY_LINK__">🔒 Get Instant Access — $27</a>
+    <p class="guarantee">🛡️ 14-day money-back guarantee. If it doesn't save you from at least one KDP headache, email us for a full refund.</p>
+  </div>
+
+  <div class="card">
+    <h2>Questions</h2>
+    <details><summary>Does it work for my kind of book?</summary><p>Yes — any print book you upload to KDP as a PDF: low-content books, workbooks, journals, puzzle books, colouring books, novels. Paperback trims and papers are covered, with or without bleed.</p></details>
+    <details><summary>Is my book uploaded to your server?</summary><p>No. The checking happens entirely in your browser on your own device. Your files never leave your computer — you can even disconnect from the internet after the page loads.</p></details>
+    <details><summary>Does it guarantee KDP will accept my book?</summary><p>No tool can promise that — KDP also reviews content. What it does guarantee is that the technical problems KDP rejects books for (sizes, margins, fonts, image quality) are caught and explained before you upload.</p></details>
+    <details><summary>What do I get after paying?</summary><p>WarriorPlus sends you to your personal license page, which shows your own license code. Enter your name and code in the tool once — and start checking books.</p></details>
+    <details><summary>What if it doesn't work for me?</summary><p>You're covered by a 14-day money-back guarantee. Email klankhan451@gmail.com and we'll sort it out.</p></details>
+  </div>
+
+  <p style="text-align:center;font-size:14px;color:#667">Support: klankhan451@gmail.com · Not affiliated with Amazon or KDP</p>
+</div>
+
+<footer>© Songlap Deals · KDP PrintReady Inspector Pro · Personal Use license</footer>
+<a class="sticky" href="__BUY_LINK__">Get PrintReady Inspector Pro — $27</a>
+</body>
+</html>
